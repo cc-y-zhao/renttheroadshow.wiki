@@ -7,11 +7,13 @@ Welcome to the RentTheRoadShow wiki! RentTheRoadShow, an AirBnb clone, is a webs
 
 ## 2. Hosting on Heroku
 ## 3. Cars
-* Both logged in and logged out users can view cars directory as well as navigate to a single car's 
+* All can view directory of cars as well as navigate to a single car's page
+* Logged in users can list their cars for rent
+* Logged in users can update and/or delete their car listings
 ## 4. Reviews
-* Logged in users can post reviews about a movie they’ve watched
+* Logged in users can post reviews for a car that they have rented
 * Logged in users can edit or delete their own reviews
-* All users can see reviews on each movie
+* All users can see reviews on each car
 ## 7. Production README
 * Brief explanation of what the app is and does
 * How to start development environment
