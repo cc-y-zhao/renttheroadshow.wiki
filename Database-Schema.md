@@ -1,5 +1,3 @@
-
-<img width="1032" alt="Screen Shot 2022-03-04 at 5 09 06 PM" src="https://user-images.githubusercontent.com/89670029/156861245-b7240092-9cac-4fc6-ae0a-8f233ad213ce.png">
 ## `Users`
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
@@ -36,4 +34,6 @@
 | content     | text      | not null              |
 | rating      | integer   | not null              |
 | created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              
+| updated_at  | datetime  | not null              |
+
+<img width="1032" alt="Screen Shot 2022-03-04 at 5 09 06 PM" src="https://user-images.githubusercontent.com/89670029/156861245-b7240092-9cac-4fc6-ae0a-8f233ad213ce.png">
