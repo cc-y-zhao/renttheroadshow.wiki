@@ -14,10 +14,13 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
+| ownerId     | integer   | not null, foreign key |
 | name        | string    | not null              |
 | description | text      |                       |
 | brand       | string    | not null              |
 | model       | string    | not null              |
+| city        | string    | not null              |
+| state       | string    | not null              |
 | imageURL    | string    | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
@@ -27,10 +30,10 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
+| userId      | integer   | not null, foreign key |
+| carId       | integer   | not null, foreign key |
 | content     | text      | not null              |
 | rating      | integer   | not null              |
-| userId      | integer   | not null, foreign key |
-| car  Id     | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 * `userId` references `user` table
